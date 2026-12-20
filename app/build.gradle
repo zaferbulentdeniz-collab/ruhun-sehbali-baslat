@@ -1,0 +1,29 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.denizafer.ruhunbaslat'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.denizafer.ruhunbaslat'
+        minSdk 21
+        // 22: Android 10'da "diğer uygulamaların üzerinde gösterme" izni
+        // kurulumda kendiliğinden verilir; açılışta başka uygulamayı başlatmak için gerekli.
+        //noinspection ExpiredTargetSdkVersion
+        targetSdk 22
+        versionCode 1
+        versionName '1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
